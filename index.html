@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitPulse - Premium Fitness & Sports Store</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container header-container">
+            <div class="brand">
+                <div class="logo-box">
+                    <i class="fa-solid fa-bolt logo-icon"></i>
+                </div>
+                <div class="brand-text">
+                    <h1>FitPulse</h1>
+                    <span>Elevate Your Performance</span>
+                </div>
+            </div>
+            
+            <div class="header-details">
+                <div class="info-pill">
+                    <i class="fa-solid fa-bullseye"></i>
+                    <div>
+                        <strong>Vision & Mission</strong>
+                        <p>Providing top-tier athletic equipment to power your journey.</p>
+                    </div>
+                </div>
+                <div class="info-pill">
+                    <i class="fa-solid fa-user-shield"></i>
+                    <div>
+                        <strong>About Owner</strong>
+                        <p>
+                            Academic  Project - E-Commerce Platform</p>
+                    </div>
+                </div>
+                <div class="info-pill">
+                    <i class="fa-solid fa-headset"></i>
+                    <div>
+                        <strong>Contact Us</strong>
+                        <p>support@fitpulse.com | +1 (800) 555-0199</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="nav-bar">
+        <div class="container nav-container">
+            <a href="#home-gym"><i class="fa-solid fa-dumbbell"></i> Home Gym</a>
+            <a href="#sportswear"><i class="fa-solid fa-shirt"></i> Sportswear</a>
+            <a href="#fitness-acc"><i class="fa-solid fa-mat"></i> Accessories</a>
+            <a href="#outdoor-gear"><i class="fa-solid fa-person-biking"></i> Outdoor Gear</a>
+            <a href="#supplements"><i class="fa-solid fa-jar"></i> Supplements</a>
+        </div>
+    </nav>
+
+    <main class="container catalog">
+
+        <section id="home-gym" class="category-section">
+            <div class="section-header">
+                <h2><i class="fa-solid fa-dumbbell"></i> Home Gym Equipment</h2>
+                <span class="badge">2 Items</span>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <img src="https://images.pexels.com/photos/1954524/pexels-photo-1954524.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Pro-Runner Motorized Treadmill" />
+                        <span class="category-tag">Gym Equipment</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Pro-Runner Motorized Treadmill</h3>
+                        <p class="specs">2.5 HP continuous-duty motor, LCD display tracking speed, distance, calories & heart rate.</p>
+                        <div class="card-footer">
+                            <span class="price">$499.99</span>
+                            <button class="btn btn-primary" onclick="addToCart(499.99, 'Pro-Runner Treadmill')">
+                                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <img src="https://images.pexels.com/photos/669584/pexels-photo-669584.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Adjustable Dumbbell Set">
+                        <span class="category-tag">Gym Equipment</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Adjustable Dumbbell Set (20kg)</h3>
+                        <p class="specs">Heavy-duty cast iron weights with ergonomic neoprene grip handle and safety lock collars.</p>
+                        <div class="card-footer">
+                            <span class="price">$89.99</span>
+                            <button class="btn btn-primary" onclick="addToCart(89.99, 'Adjustable Dumbbell Set')">
+                                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sportswear" class="category-section">
+            <div class="section-header">
+                <h2><i class="fa-solid fa-shirt"></i> Sportswear</h2>
+                <span class="badge">2 Items</span>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=500&q=80" alt="Performance Running Shoes">
+                        <span class="category-tag">Apparel</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Pro-Performance Running Shoes</h3>
+                        <p class="specs">Breathable mesh upper with shock-absorbing air cushioning for maximum endurance.</p>
+                        <div class="card-footer">
+                            <span class="price">$79.99</span>
+                            <button class="btn btn-primary" onclick="addToCart(79.99, 'Pro Running Shoes')">
+                                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=500&q=80" alt="Dri-Fit Training Shirt">
+                        <span class="category-tag">Apparel</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Dri-Fit Athletic T-Shirt</h3>
+                        <p class="specs">Moisture-wicking, ultra-lightweight fabric engineered for intense workouts and training.</p>
+                        <div class="card-footer">
+                            <span class="price">$24.99</span>
+                            <button class="btn btn-primary" onclick="addToCart(24.99, 'Dri-Fit T-Shirt')">
+                                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="fitness-acc" class="category-section">
+            <div class="section-header">
+                <h2><i class="fa-solid fa-bars-staggered"></i> Fitness Accessories</h2>
+                <span class="badge">2 Items</span>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?auto=format&fit=crop&w=500&q=80" alt="Non-Slip Yoga Mat">
+                        <span class="category-tag">Accessories</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Non-Slip Eco Yoga Mat (8mm)</h3>
+                        <p class="specs">High-density eco-friendly TPE cushioning material with carry strap included.</p>
+                        <div class="card-footer">
+                            <span class="price">$29.99</span>
+                            <button class="btn btn-primary" onclick="addToCart(29.99, 'Eco Yoga Mat')">
+                                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1598289431512-b97b0917affc?auto=format&fit=crop&w=500&q=80" alt="Resistance Exercise Bands">
+                        <span class="category-tag">Accessories</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Heavy-Duty Resistance Bands Set</h3>
+                        <p class="specs">Set of 5 color-coded latex resistance levels with handles and door anchor.</p>
+                        <div class="card-footer">
+                            <span class="price">$19.99</span>
+                            <button class="btn btn-primary" onclick="addToCart(19.99, 'Resistance Bands')">
+                                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="outdoor-gear" class="category-section">
+            <div class="section-header">
+                <h2><i class="fa-solid fa-person-biking"></i> Outdoor Sports Gear</h2>
+                <span class="badge">2 Items</span>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=500&q=80" alt="Mountain Bike">
+                        <span class="category-tag">Outdoor</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>All-Terrain Mountain Bike</h3>
+                        <p class="specs">Lightweight aluminum frame, 21-speed Shimano gearing system with dual disc brakes.</p>
+                        <div class="card-footer">
+                            <span class="price">$349.99</span>
+                            <button class="btn btn-primary" onclick="addToCart(349.99, 'Mountain Bike')">
+                                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=500&q=80" alt="2-Person Camping Tent">
+                        <span class="category-tag">Outdoor</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Waterproof 2-Person Camping Tent</h3>
+                        <p class="specs">Weatherproof dome structure with quick setup feature and ventilation mesh windows.</p>
+                        <div class="card-footer">
+                            <span class="price">$69.99</span>
+                            <button class="btn btn-primary" onclick="addToCart(69.99, 'Camping Tent')">
+                                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="supplements" class="category-section">
+            <div class="section-header">
+                <h2><i class="fa-solid fa-jar"></i> Nutrition Supplements</h2>
+                <span class="badge">2 Items</span>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1579722821273-0f6c7d44362f?auto=format&fit=crop&w=500&q=80" alt="100% Whey Protein">
+                        <span class="category-tag">Supplements</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>100% Gold Whey Protein Isolate (2kg)</h3>
+                        <p class="specs">24g pure protein per serving with BCAAs for fast muscle recovery and growth.</p>
+                        <div class="card-footer">
+                            <span class="price">$64.99</span>
+                            <button class="btn btn-primary" onclick="addToCart(64.99, '100% Whey Protein')">
+                                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1593095948071-474c5cc2989d?auto=format&fit=crop&w=500&q=80" alt="Creatine Monohydrate">
+                        <span class="category-tag">Supplements</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Micronized Creatine Powder (300g)</h3>
+                        <p class="specs">Unflavored 100% pure creatine monohydrate to boost high-intensity workout performance.</p>
+                        <div class="card-footer">
+                            <span class="price">$29.99</span>
+                            <button class="btn btn-primary" onclick="addToCart(29.99, 'Creatine Monohydrate')">
+                                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <aside class="cart-floating">
+        <div class="container cart-container">
+            <div class="cart-info">
+                <i class="fa-solid fa-basket-shopping cart-icon"></i>
+                <div>
+                    <span class="cart-label">Shopping Basket Total:</span>
+                    <h2 id="total-price">$0.00</h2>
+                </div>
+            </div>
+            <div class="cart-actions">
+                <button class="btn btn-outline" onclick="resetCart()">
+                    <i class="fa-solid fa-rotate-left"></i> Reset Basket
+                </button>
+                <button class="btn btn-accent" onclick="checkoutAlert()">
+                    <i class="fa-solid fa-credit-card"></i> Proceed to Checkout
+                </button>
+            </div>
+        </div>
+    </aside>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>
